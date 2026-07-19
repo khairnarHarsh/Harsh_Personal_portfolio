@@ -2,40 +2,31 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "AI Powered Code Analyzer",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "An AI-powered MERN code review platform that analyzes source code and provides intelligent feedback using Google Gemini API integration. Built with a responsive React frontend, Node/Express backend, and secure environment configurations.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
-    github: "#",
+    tags: ["React.js", "Node.js", "Express.js", "Gemini API", "MongoDB"],
+    link: "https://ai-powered-code-analyzer-frontend-82mv.onrender.com/",
+    github: "https://github.com/khairnarHarsh/AI_Powered-Code-Analyzer",
   },
   {
-    title: "E-Commerce Platform",
+    title: "RealEstate Platform",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "A full-stack property buying/selling platform featuring JWT authentication, role-based authorization, dynamic property listing search and filters, and a custom admin CRUD panel with full data controls.",
     image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
-    github: "#",
+    tags: ["MERN Stack", "JWT Auth", "RESTful API", "Tailwind CSS", "Git"],
+    link: "https://realstate-tau-seven.vercel.app/",
+    github: "https://github.com",
   },
   {
-    title: "AI Writing Assistant",
+    title: "Snappy - Real-Time Chat App",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "A real-time chat application featuring typing indicators, live presence tracking, and protected user sessions via Socket.IO, JWT, and Node.js backend architecture with robust CORS error handling and validation.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
-  },
-  {
-    title: "Project Management Tool",
-    description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
+    tags: ["React.js", "Node.js", "Express.js", "Socket.IO", "MongoDB"],
+    link: "https://github.com/khairnarHarsh/Snappy-The-real-time-chat-web-app",
+    github: "https://github.com/khairnarHarsh/Snappy-The-real-time-chat-web-app",
   },
 ];
 

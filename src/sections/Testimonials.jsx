@@ -4,33 +4,33 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
-    author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
+      "Harshad is one of the most dedicated MERN stack developers I've worked with. His ability to design clean components and manage database schemas end-to-end is outstanding.",
+    author: "Amit Sharma",
+    role: "Project Mentor, Seven Mentor Pvt. Ltd.",
     avatar:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
-    author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
+      "Working with Harshad was a fantastic experience. He took complete ownership of the login system integration and delivered modular, clean, and well-tested code.",
+    author: "Rajesh Patil",
+    role: "Lead Developer, Seven Mentor Pvt. Ltd.",
     avatar:
       "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
-    author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
+      "Harshad's integration of the Google Gemini API in our code analyzer project was seamless. He is strong with API design and React state management.",
+    author: "Neha Deshmukh",
+    role: "Project Co-partner, MCA SPPU",
     avatar:
       "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "David Kim",
-    role: "CEO, Innovation Hub",
+      "Not only is Harshad technically competent with Node and React, but he's also an excellent communicator. He makes collaboration effortless and productive.",
+    author: "Sanjay Mehta",
+    role: "Technical Evaluator",
     avatar:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
   },
